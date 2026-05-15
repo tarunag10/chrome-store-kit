@@ -1,0 +1,67 @@
+{
+  "product": {
+    "name": "Focus Shield",
+    "summary": "Block distracting overlays, restore page controls, and keep browsing focused.",
+    "category": "Productivity",
+    "language": "English",
+    "developer": "Tarun Agarwal",
+    "support": "For support, use the support URL or email listed on the Chrome Web Store page.",
+    "privacyPolicyLastUpdated": "May 15, 2026"
+  },
+  "brand": {
+    "tagline": "Cleaner pages. Fewer interruptions.",
+    "hero": "Browse with fewer interruptions",
+    "primary": "#2dd4bf",
+    "secondary": "#a3e635",
+    "accent": "#f59e0b",
+    "background": "#08111f",
+    "panel": "#13223a"
+  },
+  "features": [
+    "Hides distracting page overlays.",
+    "Restores scroll and pointer controls.",
+    "Lets users pause protection on individual sites.",
+    "Includes a local settings page.",
+    "Uses safety rules for sensitive workflows."
+  ],
+  "safety": [
+    "Payment forms",
+    "Checkout flows",
+    "Cookie consent",
+    "File uploads",
+    "Navigation"
+  ],
+  "coverage": [
+    "News sites",
+    "Social feeds",
+    "Documentation",
+    "Blogs",
+    "Research pages",
+    "Shopping research",
+    "Dashboards",
+    "Generic fallback"
+  ],
+  "permissions": [
+    {
+      "name": "activeTab",
+      "reason": "Used to apply the user's controls to the active tab."
+    },
+    {
+      "name": "storage",
+      "reason": "Used to save local settings and disabled-site preferences."
+    },
+    {
+      "name": "Content script access",
+      "reason": "Needed to inspect page overlays and restore page controls."
+    }
+  ],
+  "privacy": {
+    "singlePurpose": "Focus Shield reduces distracting overlays and restores page usability controls.",
+    "dataUsage": "Focus Shield stores settings locally in browser storage and does not sell or share user data.",
+    "pageAccess": "Focus Shield runs on pages so it can detect overlays and restore the browsing surface.",
+    "network": "Focus Shield does not transmit page content to a remote server."
+  },
+  "output": {
+    "dir": "chrome-web-store"
+  }
+}

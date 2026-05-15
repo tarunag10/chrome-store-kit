@@ -1,0 +1,8 @@
+node_modules/
+chrome-web-store/assets/
+chrome-web-store/source/
+examples/*/chrome-web-store/assets/
+examples/*/chrome-web-store/source/
+.DS_Store
+*.log
+*.zip

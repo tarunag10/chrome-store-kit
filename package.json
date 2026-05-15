@@ -1,0 +1,27 @@
+{
+  "name": "chrome-store-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reusable Chrome Web Store listing, privacy, and image asset generator for browser extensions.",
+  "type": "module",
+  "bin": {
+    "chrome-store-kit": "src/cli.mjs"
+  },
+  "scripts": {
+    "generate": "node src/cli.mjs generate",
+    "init:demo": "node src/cli.mjs init examples/demo-extension",
+    "generate:demo": "node src/cli.mjs generate --config examples/demo-extension/chrome-store-kit.config.json",
+    "check": "node src/cli.mjs check"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "chrome-web-store",
+    "browser-extension",
+    "screenshots",
+    "store-listing",
+    "privacy-policy"
+  ],
+  "license": "MIT"
+}

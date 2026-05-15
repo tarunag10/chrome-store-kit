@@ -1,0 +1,74 @@
+{
+  "product": {
+    "name": "GhostKey",
+    "summary": "Suppress intrusive login popups, restore page scrolling, and keep control site by site.",
+    "category": "Productivity",
+    "language": "English",
+    "developer": "Tarun Agarwal",
+    "support": "Use the support channel listed on the Chrome Web Store listing.",
+    "privacyPolicyLastUpdated": "May 15, 2026"
+  },
+  "brand": {
+    "tagline": "Clear login popups. Keep reading.",
+    "hero": "Read without login walls",
+    "primary": "#00d4ff",
+    "secondary": "#44f0a4",
+    "accent": "#ff9d3f",
+    "background": "#07111f",
+    "panel": "#12213a"
+  },
+  "features": [
+    "Suppresses intrusive login and sign-up popups.",
+    "Restores scroll, pointer events, blurred content, and page backdrops.",
+    "Conservative mode is enabled by default to reduce false positives.",
+    "Aggressive mode is available when you want broader detection.",
+    "Disable the extension on any site from the popup.",
+    "Add allowlisted sites that should never be modified.",
+    "Undo the last suppression from the popup.",
+    "Debug mode logs decisions locally for troubleshooting."
+  ],
+  "safety": [
+    "Payment forms",
+    "Checkout pages",
+    "Cookie consent",
+    "File uploads",
+    "Navigation"
+  ],
+  "coverage": [
+    "LinkedIn",
+    "Quora",
+    "Reddit",
+    "Pinterest",
+    "Twitter / X",
+    "Instagram",
+    "Medium",
+    "Generic fallback"
+  ],
+  "permissions": [
+    {
+      "name": "activeTab",
+      "reason": "Used so the popup can identify the current tab and apply user controls to the active page."
+    },
+    {
+      "name": "storage",
+      "reason": "Used to save local settings such as enabled state, modes, disabled sites, and allowlisted hosts."
+    },
+    {
+      "name": "scripting",
+      "reason": "Used for browser extension scripting support when applying page-level extension behavior."
+    },
+    {
+      "name": "Content script access",
+      "reason": "Needed to inspect page overlays where the user browses and restore page usability directly in the browser."
+    }
+  ],
+  "privacy": {
+    "singlePurpose": "Suppress intrusive login popups and restore page usability.",
+    "dataUsage": "Stores settings locally in browser storage. Does not include analytics, advertising, tracking, or remote API calls.",
+    "pageAccess": "Runs on web pages to detect intrusive overlays, scroll locks, blurred content, and backdrops.",
+    "network": "Does not transmit page content to a remote server."
+  },
+  "output": {
+    "dir": "chrome-web-store"
+  }
+}
