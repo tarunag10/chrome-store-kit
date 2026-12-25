@@ -108,6 +108,24 @@ Demo output is written under:
 examples/demo-extension/chrome-web-store/
 ```
 
+## Check
+
+Validate an initialized kit before publishing (config fields, Chrome availability, and generated outputs):
+
+```bash
+chrome-store-kit check --config chrome-store-kit.config.json
+```
+
+It exits non-zero when the config is invalid, required fields are missing, or generated assets are missing.
+
+## Tests
+
+```bash
+npm test
+```
+
+Uses Node's built-in test runner (`node --test`) with no dependencies.
+
 ## Notes
 
 The generated copy is a strong starting point, but before submission you should still confirm that every claim matches the current extension behavior and the final manifest permissions.

@@ -8,6 +8,7 @@
     "chrome-store-kit": "src/cli.mjs"
   },
   "scripts": {
+    "test": "node --test tests/*.test.js",
     "generate": "node src/cli.mjs generate",
     "init:demo": "node src/cli.mjs init examples/demo-extension",
     "generate:demo": "node src/cli.mjs generate --config examples/demo-extension/chrome-store-kit.config.json",

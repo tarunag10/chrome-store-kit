@@ -1,0 +1,41 @@
+{
+  "product": {
+    "name": "Focus Mate",
+    "summary": "Hide distracting overlays and keep browsing focused.",
+    "category": "Productivity",
+    "language": "English",
+    "developer": "Tarun Agarwal",
+    "support": "Use the support URL on the Chrome Web Store listing.",
+    "privacyPolicyLastUpdated": "May 15, 2026"
+  },
+  "brand": {
+    "tagline": "Cleaner pages. Fewer interruptions.",
+    "hero": "Browse with fewer interruptions",
+    "primary": "#2dd4bf",
+    "secondary": "#a3e635",
+    "accent": "#f59e0b",
+    "background": "#08111f",
+    "panel": "#13223a"
+  },
+  "features": [
+    "Hides distracting page overlays.",
+    "Restores scroll and pointer controls."
+  ],
+  "safety": ["Payment forms", "Checkout flows"],
+  "coverage": ["News sites", "Blogs"],
+  "permissions": [
+    {
+      "name": "activeTab",
+      "reason": "Used to apply controls to the active tab."
+    }
+  ],
+  "privacy": {
+    "singlePurpose": "Focus Mate reduces distracting overlays.",
+    "dataUsage": "Stores settings locally in browser storage.",
+    "pageAccess": "Runs on pages to detect overlays.",
+    "network": "Does not transmit page content."
+  },
+  "output": {
+    "dir": "chrome-web-store"
+  }
+}
